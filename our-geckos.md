@@ -5,11 +5,6 @@ eyebrow: Individuals first
 description: Each animal is an individual first. Pairing history, lineage, and availability are part of their story, not their definition.
 permalink: /our-geckos/
 ---
-<div class="grid grid-2" style="margin:1.5rem 0 2.5rem">
-  <a class="card" href="#individuals"><div class="card-body"><h2 class="card-title">Individuals</h2><p class="card-summary">Profiles for the geckos themselves.</p></div></a>
-  <a class="card" href="{{ '/pairings/' | relative_url }}"><div class="card-body"><h2 class="card-title">Pairings</h2><p class="card-summary">Past, present, and planned pairings.</p></div></a>
-</div>
-
 <style>
 .gecko-sex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:.65rem 0 1.6rem}
 .gecko-mini{display:flex;align-items:center;gap:.75rem;padding:.65rem;border:1px solid var(--line);border-radius:5px;background:var(--panel);text-decoration:none;color:var(--ink)}
@@ -25,9 +20,8 @@ permalink: /our-geckos/
 @media(max-width:700px){.gecko-sex-grid{grid-template-columns:1fr}}
 </style>
 
-<p class="ps-note">This inventory updates automatically from gecko profiles. Changing a profile's status moves it between Current and Placed on the next site build.</p>
-<h2 id="individuals">Individuals</h2>
-<h3>Current</h3>
+<p class="ps-note">To move a gecko to Placed, open its profile in <a href="{{ '/manage/' | relative_url }}">Manage</a> and change its status to placed. The next site build updates this list automatically.</p>
+<h2 id="individuals">Current</h2>
 
 {% assign with_us = site.geckos | where: "status", "with-us" %}
 {% assign available = site.geckos | where: "status", "available" %}
