@@ -20,7 +20,6 @@ permalink: /our-geckos/
 @media(max-width:700px){.gecko-sex-grid{grid-template-columns:1fr}}
 </style>
 
-<p class="ps-note">To move a gecko to Placed, open its profile in <a href="{{ '/manage/' | relative_url }}">Manage</a> and change its status to placed. The next site build updates this list automatically.</p>
 <h2 id="individuals">Current</h2>
 
 {% assign with_us = site.geckos | where: "status", "with-us" %}
