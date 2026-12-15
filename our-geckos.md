@@ -29,7 +29,8 @@ permalink: /our-geckos/
 </style>
 
 <p class="ps-note">This inventory updates automatically from gecko profiles. Changing a profile's status moves it between Current and Placed on the next site build.</p>
-<h2 id="individuals">Individuals</h2>\n<h3>Current</h3>
+<h2 id="individuals">Individuals</h2>
+<h3>Current</h3>
 
 {% assign with_us = site.geckos | where: "status", "with-us" %}
 {% assign available = site.geckos | where: "status", "available" %}
@@ -37,7 +38,8 @@ permalink: /our-geckos/
 {% assign current_males = current_geckos | where: "sex", "Male" %}
 {% assign current_females = current_geckos | where: "sex", "Female" %}
 
-{% if current_geckos.size == 0 %}<p>No current geckos are recorded.</p>{% endif %}\n{% if current_males.size > 0 %}
+{% if current_geckos.size == 0 %}<p>No current geckos are recorded.</p>{% endif %}
+{% if current_males.size > 0 %}
 <h3 class="sex-heading">Males</h3>
 <div class="gecko-sex-grid">
 {% for gecko in current_males %}
@@ -65,7 +67,8 @@ permalink: /our-geckos/
 </div>
 {% endif %}
 
-{% assign current_unspecified = current_geckos | where_exp: "g", "g.sex != 'Male'" | where_exp: "g", "g.sex != 'Female'" %}\n{% if current_unspecified.size > 0 %}<h3 class="sex-heading">Sex not recorded</h3>
+{% assign current_unspecified = current_geckos | where_exp: "g", "g.sex != 'Male'" | where_exp: "g", "g.sex != 'Female'" %}
+{% if current_unspecified.size > 0 %}<h3 class="sex-heading">Sex not recorded</h3>
 <div class="gecko-sex-grid">
 {% for gecko in current_geckos %}
 {% unless gecko.sex == "Male" %}
@@ -85,7 +88,8 @@ permalink: /our-geckos/
 {% assign placed_males = placed_geckos | where: "sex", "Male" %}
 {% assign placed_females = placed_geckos | where: "sex", "Female" %}
 
-{% if placed_geckos.size == 0 %}<p>No placed geckos are recorded.</p>{% endif %}\n{% if placed_males.size > 0 %}
+{% if placed_geckos.size == 0 %}<p>No placed geckos are recorded.</p>{% endif %}
+{% if placed_males.size > 0 %}
 <h3 class="sex-heading">Males</h3>
 <div class="gecko-sex-grid">
 {% for gecko in placed_males %}
