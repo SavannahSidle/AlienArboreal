@@ -6,7 +6,7 @@ description: Each animal is an individual first. Pairing history, lineage, and a
 permalink: /our-geckos/
 ---
 <style>
-.gecko-sex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:.65rem 0 1.6rem}
+.gecko-sex-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:.65rem 0 1.6rem}
 .gecko-mini{display:flex;align-items:center;gap:.75rem;padding:.65rem;border:1px solid var(--line);border-radius:5px;background:var(--panel);text-decoration:none;color:var(--ink)}
 .gecko-mini:hover{border-color:var(--moss)}
 .gecko-mini-thumb{width:64px;height:64px;flex:0 0 64px;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.03);border:1px solid var(--line)}
@@ -17,7 +17,8 @@ permalink: /our-geckos/
 .gecko-mini-copy small{display:block;margin-top:.12rem;color:var(--muted);font:400 .66rem "Space Mono",monospace}
 .gecko-mini-copy .available{color:var(--acid)}
 .sex-heading{margin:1.25rem 0 .4rem!important;font-size:1.05rem}
-@media(max-width:700px){.gecko-sex-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.gecko-sex-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.gecko-sex-grid{grid-template-columns:1fr}}
 </style>
 
 <h2 id="individuals">Current</h2>
