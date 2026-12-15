@@ -2,15 +2,12 @@
 layout: gecko-collection
 title: Our Geckos
 eyebrow: Individuals first
-description: Individual geckos, pairings, and family histories.
+description: Each animal is an individual first. Pairing history, lineage, and availability are part of their story, not their definition.
 permalink: /our-geckos/
 ---
-**Each animal is an individual first.** Pairing history, lineage, and availability are part of their story, not their definition.
-
-<div class="grid grid-3" style="margin:1.5rem 0 2.5rem">
+<div class="grid grid-2" style="margin:1.5rem 0 2.5rem">
   <a class="card" href="#individuals"><div class="card-body"><h2 class="card-title">Individuals</h2><p class="card-summary">Profiles for the geckos themselves.</p></div></a>
   <a class="card" href="{{ '/pairings/' | relative_url }}"><div class="card-body"><h2 class="card-title">Pairings</h2><p class="card-summary">Past, present, and planned pairings.</p></div></a>
-  <a class="card" href="{{ '/lineage/' | relative_url }}"><div class="card-body"><h2 class="card-title">Lineage</h2><p class="card-summary">Family histories, parentage, offspring, and the visual Family Tree.</p></div></a>
 </div>
 
 <style>
