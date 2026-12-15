@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<style>
+.gecko-hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#e7edda 0%,#cbd9b6 60%,#a6bc90 100%);color:#243729;border-bottom:1px solid #9caf8b}
+.gecko-hero-inner{position:relative;z-index:1;max-width:72rem;margin:auto;padding:clamp(2.5rem,7vw,6rem) clamp(1.25rem,5vw,4rem)}
+.gecko-hero .gecko-kicker{font:600 .8rem/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#38543c;margin:0 0 .7rem}
+.gecko-hero h1{font:400 clamp(2.6rem,7vw,5rem)/1.05 Georgia,serif;color:#233b29;margin:0 0 1rem}
+.gecko-hero .gecko-lede{font:400 clamp(1rem,2vw,1.2rem)/1.55 system-ui,sans-serif;color:#314632;max-width:30rem;margin:0 0 1.4rem}
+.gecko-hero .gecko-browse{display:inline-block;background:#294b32;color:#fff;text-decoration:none;border-radius:.35rem;padding:.75rem 1.1rem;font:600 1rem/1.3 system-ui,sans-serif}
+.gecko-hero .gecko-browse:focus-visible{outline:3px solid #203b29;outline-offset:4px}
+.gecko-hero-leaves{position:absolute;right:-2%;top:0;height:100%;width:43%;opacity:.64;pointer-events:none}
+@media(max-width:650px){.gecko-hero-leaves{width:48%;opacity:.18}.gecko-hero-inner{padding:2.6rem 1.25rem}}
+</style>
+<header class="gecko-hero">
+<svg class="gecko-hero-leaves" viewBox="0 0 320 240" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+<defs>
+<g id="gecko-leaf">
+<path d="M0 0 C-38 -14 -40 -57 -16 -91 C12 -69 28 -29 0 0Z" fill="#6d9060" stroke="#52734b" stroke-width="1.2"/>
+<path d="M0 0 Q-11 -44 -16 -88 M-7 -26 L-29 -43 M-10 -40 L8 -57 M-13 -55 L-29 -65 M-14 -66 L-4 -76" fill="none" stroke="#a7bd8b" stroke-width="1.3"/>
+</g>
+</defs>
+<path d="M290 255 Q245 143 300 -20 M265 160 Q210 108 165 87" fill="none" stroke="#54734c" stroke-width="4"/>
+<use href="#gecko-leaf" transform="translate(281 223) rotate(-60) scale(1.1)"/>
+<use href="#gecko-leaf" transform="translate(267 175) rotate(47) scale(1.2)"/>
+<use href="#gecko-leaf" transform="translate(273 125) rotate(-43) scale(1.15)"/>
+<use href="#gecko-leaf" transform="translate(286 73) rotate(43)"/>
+<use href="#gecko-leaf" transform="translate(224 120) rotate(-68) scale(.9)"/>
+<use href="#gecko-leaf" transform="translate(185 98) rotate(-44) scale(.75)"/>
+</svg>
+<div class="gecko-hero-inner">
+<p class="gecko-kicker">{{ page.eyebrow | escape }}</p>
+<h1>{{ page.title | escape }}</h1>
+<p class="gecko-lede">{{ page.description | escape }}</p>
+<a class="gecko-browse" href="#individuals">Browse individuals</a>
+</div>
+</header>
+<section class="page-content"><div class="container narrow prose">{{ content }}</div></section>
