@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: gecko-collection
 title: Our Geckos
 eyebrow: Individuals first
 description: Individual geckos, pairings, and family histories.
